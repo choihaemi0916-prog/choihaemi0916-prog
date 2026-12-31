@@ -105,7 +105,7 @@ Vue 3 + Spring Boot (JSP · MyBatis), MySQL (AWS RDS)
 ## 📫 Contact
 
 * Email : choihaemi0916@gmail.com
-* Portfolio : [포트폴리오 바로가기](https://choihyemee0916.dothome.co.kr/profile.html)
+* Portfolio : [포트폴리오 바로가기]()
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFDCCF,50:C9EBDD,100:D9D2F7&height=110&section=footer" width="100%" alt="footer">
